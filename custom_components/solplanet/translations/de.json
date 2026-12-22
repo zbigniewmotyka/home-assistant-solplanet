@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "host": "IP-Adresse oder Hostname des Solplanet-Wechselrichters",
+          "interval": "Aktualisierungsintervall (Sekunden)"
+        }
+      },
+      "reconfigure": {
+        "title": "Solplanet neu konfigurieren",
+        "description": "Abfrageintervall für dieses Gerät ändern",
+        "data": {
+          "interval": "Aktualisierungsintervall (Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Gerät nicht möglich",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "abort": {
+      "already_configured": "Das Gerät ist bereits eingerichtet",
+      "reconfigure_successful": "Konfiguration erfolgreich aktualisiert"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Solplanet einrichten",
+        "description": "Abfrageintervall für dieses Gerät ändern",
+        "data": {
+          "interval": "Aktualisierungsintervall (Sekunden)"
+        }
+      }
+    }
+  }
+}
